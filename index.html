@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VK Mini App</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 0; padding: 16px; }
+      .card { max-width: 520px; margin: 40px auto; padding: 20px; border: 1px solid #eee; border-radius: 12px; }
+      button { padding: 10px 14px; border: 0; border-radius: 10px; background: #2788ff; color: white; cursor: pointer; }
+      button:active { transform: translateY(1px); }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Привет из VK Mini Apps</h2>
+      <p id="status">Загрузка…</p>
+      <button id="btn">Пинг</button>
+    </div>
+
+    <script>
+      const status = document.getElementById('status');
+      const btn = document.getElementById('btn');
+
+      status.textContent = 'Готово. Нажми “Пинг”.';
+
+      btn.addEventListener('click', async () => {
+        status.textContent = 'Нажатие отправлено (пока без сервера)…';
+      });
+    </script>
+  </body>
+</html>
